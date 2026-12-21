@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="28" passed="25" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-20T21:37:42 IST" name="Suite" finished-at="2026-12-20T21:38:43 IST" duration-ms="60255">
+    <groups>
+    </groups>
+    <test started-at="2026-12-20T21:37:42 IST" name="Test" finished-at="2026-12-20T21:38:43 IST" duration-ms="60255">
+      <class name="com.dec18.shop.CheckoutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:10 IST" name="setUp" finished-at="2026-12-20T21:38:12 IST" duration-ms="1676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="completeOrder()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:12 IST" name="completeOrder" finished-at="2026-12-20T21:38:12 IST" duration-ms="264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:12 IST" name="tearDown" finished-at="2026-12-20T21:38:12 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:12 IST" name="setUp" finished-at="2026-12-20T21:38:14 IST" duration-ms="1673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="missingFirstName()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:14 IST" name="missingFirstName" finished-at="2026-12-20T21:38:14 IST" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- missingFirstName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:14 IST" name="tearDown" finished-at="2026-12-20T21:38:14 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:14 IST" name="setUp" finished-at="2026-12-20T21:38:16 IST" duration-ms="1645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="missingPostalCode()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:16 IST" name="missingPostalCode" finished-at="2026-12-20T21:38:16 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- missingPostalCode -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:16 IST" name="tearDown" finished-at="2026-12-20T21:38:16 IST" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:16 IST" name="setUp" finished-at="2026-12-20T21:38:18 IST" duration-ms="1818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="overviewShowsCorrectItemTotal()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:18 IST" name="overviewShowsCorrectItemTotal" finished-at="2026-12-20T21:38:18 IST" duration-ms="222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- overviewShowsCorrectItemTotal -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:18 IST" name="tearDown" finished-at="2026-12-20T21:38:18 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:18 IST" name="setUp" finished-at="2026-12-20T21:38:20 IST" duration-ms="1673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="overviewShowsGrandTotal()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:20 IST" name="overviewShowsGrandTotal" finished-at="2026-12-20T21:38:20 IST" duration-ms="277" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Total: $35.00] but found [Total: $32.39]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Total: $35.00] but found [Total: $32.39]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.dec18.shop.CheckoutTest.overviewShowsGrandTotal(CheckoutTest.java:91)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- overviewShowsGrandTotal -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CheckoutTest@5aa9e4eb]" started-at="2026-12-20T21:38:20 IST" name="tearDown" finished-at="2026-12-20T21:38:20 IST" duration-ms="128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.dec18.shop.CheckoutTest -->
+      <class name="com.dec18.shop.ProductDetailsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:36 IST" name="setUp" finished-at="2026-12-20T21:38:37 IST" duration-ms="1373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addToCartFromDetailsPage()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:37 IST" name="addToCartFromDetailsPage" finished-at="2026-12-20T21:38:38 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartFromDetailsPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:38 IST" name="tearDown" finished-at="2026-12-20T21:38:38 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:38 IST" name="setUp" finished-at="2026-12-20T21:38:39 IST" duration-ms="1381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="backToProductsButton()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:39 IST" name="backToProductsButton" finished-at="2026-12-20T21:38:39 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToProductsButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:39 IST" name="tearDown" finished-at="2026-12-20T21:38:39 IST" duration-ms="135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:39 IST" name="setUp" finished-at="2026-12-20T21:38:41 IST" duration-ms="1360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="detailsPageShowsPrice()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:41 IST" name="detailsPageShowsPrice" finished-at="2026-12-20T21:38:41 IST" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- detailsPageShowsPrice -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:41 IST" name="tearDown" finished-at="2026-12-20T21:38:41 IST" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:41 IST" name="setUp" finished-at="2026-12-20T21:38:42 IST" duration-ms="1433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="openProductShowsDetails()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:42 IST" name="openProductShowsDetails" finished-at="2026-12-20T21:38:43 IST" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openProductShowsDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.ProductDetailsTest@385c9627]" started-at="2026-12-20T21:38:43 IST" name="tearDown" finished-at="2026-12-20T21:38:43 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.dec18.shop.ProductDetailsTest -->
+      <class name="com.dec18.shop.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:42 IST" name="setUp" finished-at="2026-12-20T21:37:44 IST" duration-ms="1998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyPassword()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:44 IST" name="emptyPassword" finished-at="2026-12-20T21:37:45 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:45 IST" name="tearDown" finished-at="2026-12-20T21:37:45 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:45 IST" name="setUp" finished-at="2026-12-20T21:37:46 IST" duration-ms="1160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyUsername()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:46 IST" name="emptyUsername" finished-at="2026-12-20T21:37:46 IST" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:46 IST" name="tearDown" finished-at="2026-12-20T21:37:46 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:46 IST" name="setUp" finished-at="2026-12-20T21:37:48 IST" duration-ms="1353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidPassword()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:48 IST" name="invalidPassword" finished-at="2026-12-20T21:37:48 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:48 IST" name="tearDown" finished-at="2026-12-20T21:37:48 IST" duration-ms="128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:48 IST" name="setUp" finished-at="2026-12-20T21:37:49 IST" duration-ms="1221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="lockedOutUser()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:49 IST" name="lockedOutUser" finished-at="2026-12-20T21:37:49 IST" duration-ms="209" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Epic sadface: Your account is suspended] but found [Epic sadface: Sorry, this user has been locked out.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Epic sadface: Your account is suspended] but found [Epic sadface: Sorry, this user has been locked out.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.dec18.shop.LoginTest.lockedOutUser(LoginTest.java:78)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lockedOutUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:49 IST" name="tearDown" finished-at="2026-12-20T21:37:49 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:49 IST" name="setUp" finished-at="2026-12-20T21:37:51 IST" duration-ms="1468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLogin()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:51 IST" name="validLogin" finished-at="2026-12-20T21:37:51 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.LoginTest@59474f18]" started-at="2026-12-20T21:37:51 IST" name="tearDown" finished-at="2026-12-20T21:37:51 IST" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.dec18.shop.LoginTest -->
+      <class name="com.dec18.shop.CartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:00 IST" name="setUp" finished-at="2026-12-20T21:38:01 IST" duration-ms="1407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addOneItemShowsBadge()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:01 IST" name="addOneItemShowsBadge" finished-at="2026-12-20T21:38:02 IST" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addOneItemShowsBadge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:02 IST" name="tearDown" finished-at="2026-12-20T21:38:02 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:02 IST" name="setUp" finished-at="2026-12-20T21:38:03 IST" duration-ms="1412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addTwoItemsShowsBadge()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:03 IST" name="addTwoItemsShowsBadge" finished-at="2026-12-20T21:38:03 IST" duration-ms="124" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [3] but found [2]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [3] but found [2]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.dec18.shop.CartTest.addTwoItemsShowsBadge(CartTest.java:88)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addTwoItemsShowsBadge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:03 IST" name="tearDown" finished-at="2026-12-20T21:38:03 IST" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:03 IST" name="setUp" finished-at="2026-12-20T21:38:05 IST" duration-ms="1369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="cartContainsAddedItem()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:05 IST" name="cartContainsAddedItem" finished-at="2026-12-20T21:38:05 IST" duration-ms="666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartContainsAddedItem -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:05 IST" name="tearDown" finished-at="2026-12-20T21:38:05 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:05 IST" name="setUp" finished-at="2026-12-20T21:38:07 IST" duration-ms="1463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="continueShoppingReturnsToProducts()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:07 IST" name="continueShoppingReturnsToProducts" finished-at="2026-12-20T21:38:08 IST" duration-ms="673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- continueShoppingReturnsToProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:08 IST" name="tearDown" finished-at="2026-12-20T21:38:08 IST" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:08 IST" name="setUp" finished-at="2026-12-20T21:38:09 IST" duration-ms="1408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="removeItemFromCart()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:09 IST" name="removeItemFromCart" finished-at="2026-12-20T21:38:10 IST" duration-ms="701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeItemFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.CartTest@3fc2959f]" started-at="2026-12-20T21:38:10 IST" name="tearDown" finished-at="2026-12-20T21:38:10 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.dec18.shop.CartTest -->
+      <class name="com.dec18.shop.MenuTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:20 IST" name="setUp" finished-at="2026-12-20T21:38:22 IST" duration-ms="1501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="aboutLinkOpensSauceLabs()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:22 IST" name="aboutLinkOpensSauceLabs" finished-at="2026-12-20T21:38:29 IST" duration-ms="7180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aboutLinkOpensSauceLabs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:29 IST" name="tearDown" finished-at="2026-12-20T21:38:29 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:29 IST" name="setUp" finished-at="2026-12-20T21:38:31 IST" duration-ms="1425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logoutReturnsToLogin()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:31 IST" name="logoutReturnsToLogin" finished-at="2026-12-20T21:38:31 IST" duration-ms="689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutReturnsToLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:31 IST" name="tearDown" finished-at="2026-12-20T21:38:31 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:31 IST" name="setUp" finished-at="2026-12-20T21:38:33 IST" duration-ms="1381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="menuShowsFourLinks()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:33 IST" name="menuShowsFourLinks" finished-at="2026-12-20T21:38:33 IST" duration-ms="644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- menuShowsFourLinks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:33 IST" name="tearDown" finished-at="2026-12-20T21:38:34 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:34 IST" name="setUp" finished-at="2026-12-20T21:38:35 IST" duration-ms="1375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="resetAppStateClearsCart()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:35 IST" name="resetAppStateClearsCart" finished-at="2026-12-20T21:38:36 IST" duration-ms="890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetAppStateClearsCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.MenuTest@6989da5e]" started-at="2026-12-20T21:38:36 IST" name="tearDown" finished-at="2026-12-20T21:38:36 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.dec18.shop.MenuTest -->
+      <class name="com.dec18.shop.InventoryTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:51 IST" name="setUp" finished-at="2026-12-20T21:37:53 IST" duration-ms="1767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addButtonChangesToRemove()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:53 IST" name="addButtonChangesToRemove" finished-at="2026-12-20T21:37:53 IST" duration-ms="109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addButtonChangesToRemove -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:53 IST" name="tearDown" finished-at="2026-12-20T21:37:53 IST" duration-ms="123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:53 IST" name="setUp" finished-at="2026-12-20T21:37:55 IST" duration-ms="1655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sixProductsDisplayed()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:55 IST" name="sixProductsDisplayed" finished-at="2026-12-20T21:37:55 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sixProductsDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:55 IST" name="tearDown" finished-at="2026-12-20T21:37:55 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:55 IST" name="setUp" finished-at="2026-12-20T21:37:57 IST" duration-ms="1386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sortNameZtoA()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:57 IST" name="sortNameZtoA" finished-at="2026-12-20T21:37:57 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortNameZtoA -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:57 IST" name="tearDown" finished-at="2026-12-20T21:37:57 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:57 IST" name="setUp" finished-at="2026-12-20T21:37:58 IST" duration-ms="1357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sortPriceHighToLow()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:58 IST" name="sortPriceHighToLow" finished-at="2026-12-20T21:37:58 IST" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortPriceHighToLow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:58 IST" name="tearDown" finished-at="2026-12-20T21:37:58 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:37:58 IST" name="setUp" finished-at="2026-12-20T21:38:00 IST" duration-ms="1417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sortPriceLowToHigh()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:38:00 IST" name="sortPriceLowToHigh" finished-at="2026-12-20T21:38:00 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortPriceLowToHigh -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.dec18.shop.InventoryTest@10683d9d]" started-at="2026-12-20T21:38:00 IST" name="tearDown" finished-at="2026-12-20T21:38:00 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.dec18.shop.InventoryTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
